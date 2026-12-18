@@ -26,7 +26,11 @@ To build a C program that prints integer, float,character, and string literals o
 ### Step 4: 
    Stop
 # Program:
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/70eb853a-bc4f-4a22-9d6b-d1a0e654200d" />
+
 # Output:
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/9d4d3f9d-da8f-4b6b-aede-074e4544c0f4" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -57,7 +61,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 6:  
   Stop
 # Program:
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/c2dfd93c-30b5-4136-a99c-52754dc4526d" />
+
 # Output:
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/2b9931e5-82fe-495b-8323-3189001317b3" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -81,7 +89,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 5:    
    Stop
 # Program:
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/c1fe56c5-cb08-40bd-858e-90794fb8782b" />
+
 # Output:
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/69ec7215-0764-4b9d-9560-c146b73bf575" />
+
 # Result: 
 
 # 19AI304-Fundamentals-of-C-Programming-2025-Odd
@@ -120,7 +132,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/03255bf4-2a47-4805-9054-97ce68b20057" />
+
 # Output:
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/550c464e-303f-435c-aeb5-a8819d8a22d6" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -165,7 +181,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/9adb6f12-70cc-4efe-b210-a99949764ff0" />
+
 # Output:
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/4970642f-6d7b-4825-af58-18d5a9d0844c" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
