@@ -26,10 +26,10 @@ To build a C program that prints integer, float,character, and string literals o
 ### Step 4: 
    Stop
 # Program:
-<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/70eb853a-bc4f-4a22-9d6b-d1a0e654200d" />
+<img width="1600" height="521" alt="rec 1-exp 1" src="https://github.com/user-attachments/assets/11ac4a97-b081-49dd-b473-fe376df3aed7" />
 
 # Output:
-<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/9d4d3f9d-da8f-4b6b-aede-074e4544c0f4" />
+<img width="1600" height="521" alt="rec 1-exp 1" src="https://github.com/user-attachments/assets/9e3f058d-79c8-4e39-9659-36eca601a0cf" />
 
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
@@ -61,10 +61,10 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 6:  
   Stop
 # Program:
-<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/c2dfd93c-30b5-4136-a99c-52754dc4526d" />
+<img width="1600" height="515" alt="rec1-exp2" src="https://github.com/user-attachments/assets/a4daef58-f41c-46c8-804e-f3af26d7fb3b" />
 
 # Output:
-<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/2b9931e5-82fe-495b-8323-3189001317b3" />
+<img width="1600" height="515" alt="rec1-exp2" src="https://github.com/user-attachments/assets/bed38365-ec34-4ae4-a87b-6d3c4f313e48" />
 
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
@@ -89,10 +89,10 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 5:    
    Stop
 # Program:
-<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/c1fe56c5-cb08-40bd-858e-90794fb8782b" />
+<img width="1600" height="515" alt="rec1-exp3" src="https://github.com/user-attachments/assets/a810fa64-d18d-468e-b2fb-272b84889163" />
 
 # Output:
-<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/69ec7215-0764-4b9d-9560-c146b73bf575" />
+<img width="1600" height="515" alt="rec1-exp3" src="https://github.com/user-attachments/assets/c8b8c0f2-8ab7-4a91-83bb-3578a3751abe" />
 
 # Result: 
 
@@ -132,10 +132,10 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
-<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/03255bf4-2a47-4805-9054-97ce68b20057" />
+<img width="1600" height="509" alt="rec1-exp4" src="https://github.com/user-attachments/assets/8b9e17e5-f1e6-4ec5-baae-69ff8586a8dd" />
 
 # Output:
-<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/550c464e-303f-435c-aeb5-a8819d8a22d6" />
+<img width="1600" height="509" alt="rec1-exp4" src="https://github.com/user-attachments/assets/0d58deb3-6084-4e67-8131-838df01f179f" />
 
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
@@ -181,10 +181,10 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
-<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/9adb6f12-70cc-4efe-b210-a99949764ff0" />
+<img width="1600" height="519" alt="rec 1-exp5" src="https://github.com/user-attachments/assets/866fd2ad-f685-484c-bf8e-9e663f103e05" />
 
 # Output:
-<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/4970642f-6d7b-4825-af58-18d5a9d0844c" />
+<img width="1600" height="519" alt="rec 1-exp5" src="https://github.com/user-attachments/assets/52992c1c-c9d9-4fc0-b1af-cc69bfc6671d" />
 
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
